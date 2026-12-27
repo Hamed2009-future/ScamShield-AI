@@ -1,0 +1,1 @@
+const assert=require('node:assert/strict');const {classify}=require('./model');assert(classify('urgent click link verify password').score>.75);assert(classify('school meeting tomorrow bring notebook').score<.4);assert.equal(classify('xyzzy').score,.5);assert(classify('claim prize').signals.length>0);console.log('4 smoke tests passed');
